@@ -1,0 +1,1 @@
+/Users/paperdiamond/Documents/CODE23/iterm-styler/iterm-styler.zsh
