@@ -32,6 +32,17 @@ title "Hotfix" fire red         # 🔥 Hotfix with red tab
 
 ## 📦 Installation
 
+### Homebrew (Recommended)
+
+```bash
+brew install paperdiamond/tap/iterm-styler
+```
+
+Then add to your `~/.zshrc`:
+```bash
+source $(brew --prefix)/opt/iterm-styler/iterm-styler.zsh
+```
+
 ### Manual
 
 ```bash
